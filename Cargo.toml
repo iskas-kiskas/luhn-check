@@ -1,0 +1,9 @@
+[package]
+name = "luhn-check"
+version = "0.1.0"
+edition = "2021"
+authors = ["A. Bakker"]
+description = "Luhn check digit validation and generation for CSV exports"
+license = "MIT"
+
+[dependencies]
